@@ -70,7 +70,7 @@ Za svaki par uzastopnih članaka u kaskadi računa se kosinusna sličnost `s`, a
 pad = (1 − s) / (1 − b)
 ```
 
-gdje je `b` prosječna sličnost nepovezanih vijesti za isti model. Tako se modeli s različitim „podrazumijevanim” nivoom sličnosti mogu porediti.
+gdje je `b` prosječna sličnost nepovezanih vijesti za isti model. Tako se modeli s različitim "podrazumijevanim" nivoom sličnosti mogu porediti.
 
 ### 3. KIR: Key Information Retention
 
