@@ -1,7 +1,7 @@
 # news-mutation-tracker
 <img width="3179" height="4494" alt="Poster" src="https://github.com/user-attachments/assets/b3cb6db2-27dc-4db7-8a0c-8caf9ea18ad3" />
 
-**Graph-Based Modeling of News Propagation and Semantic Mutation Across Online Media**
+# Graph-Based Modeling of News Propagation and Semantic Mutation Across Online Media
 
 Koliko se informacija izgubi, izmijeni ili doda dok se ista vijest prenosi s portala na portal? Projekat prati vijesti kroz 9 bosanskohercegovačkih portala i mjeri promjenu sadržaja na tri načina:
 
@@ -13,7 +13,7 @@ Koliko se informacija izgubi, izmijeni ili doda dok se ista vijest prenosi s por
 
 ## Glavni nalazi
 
-| | |
+| Nalaz | Opis |
 |---|---|
 | **≈ 40 %** | ključnih imena i brojeva nestane od prvog do posljednjeg portala (KIR gubitak 39.9 %, ponderisan bitnošću 29.1 %) |
 | **21 % → 55 %** | gubitak raste s kašnjenjem: 21.2 % kad se vijest prenese za ≤ 30 min, 55.3 % nakon više od 24 h |
@@ -70,13 +70,13 @@ Za svaki par uzastopnih članaka u kaskadi računa se kosinusna sličnost `s`, a
 pad = (1 − s) / (1 − b)
 ```
 
-gdje je `b` prosječna sličnost nepovezanih vijesti za isti model. Tako se modeli s različitim „podrazumijevanim” nivoom sličnosti mogu porediti.
+gdje je `b` prosječna sličnost nepovezanih vijesti za isti model. Tako se modeli s različitim "podrazumijevanim" nivoom sličnosti mogu porediti.
 
 ### 3. KIR: Key Information Retention
 
 Embedding daje samo jedan broj, ali ne kaže **šta** je nestalo. KIR to mjeri direktno i ne koristi ni embeddinge ni jezičke modele, pa služi kao nezavisno mjerilo.
 
-1. **Jedinice informacija**: imena osoba, institucija i mjesta (NER `classla/bcms-bertic-ner`, uz regex kao rezervu) i brojevi s pojmom („11 osoba”, datumi).
+1. **Jedinice informacija**: imena osoba, institucija i mjesta (NER `classla/bcms-bertic-ner`, uz regex kao rezervu) i brojevi s pojmom ("11 osoba", datumi).
 2. **Spajanje** varijanti istog imena (rapidfuzz ≥ 0.80 ili kraće ime sadržano u dužem) i izbacivanje opštih jedinica (prisutne u > 10 % članaka).
 3. **Bitnost** jedinice = udio portala u kaskadi koji je navode.
 4. **15 osobina** za svaki par (jedinica, članak): tačno i fuzzy podudaranje, zajednički korijen, brojevi i njihova razlika, sličnost konteksta (TF-IDF char n-grami 3–5), tip jedinice…
@@ -90,7 +90,7 @@ Iz statusa se računaju KIR, gubitak = 1 − KIR, ponderisani KIR, iskrivljavanj
 
 | Pristup | macro-F1 | Tačnost |
 |---|---|---|
-| **RandomForest** | **0.699** | **0.770** |
+| RandomForest | 0.699 | 0.770 |
 | Logistička regresija | 0.563 | — |
 | Pravila (baseline) | 0.465 | — |
 
@@ -116,7 +116,7 @@ Spearman ρ između kalibrisanog pada modela i KIR gubitka, na 795 parova P1 →
 
 | Model | ρ |
 |---|---|
-| **BGE-M3** | **0.740** |
+| BGE-M3 | 0.740 |
 | LaBSE | 0.739 |
 | DistilUSE | 0.678 |
 | E5 | 0.618 |
@@ -172,6 +172,7 @@ news-mutation-tracker/
 │       ├── poredjenje_modela_summary.json
 │       ├── figures_poredjenje/    # grafikoni poređenja (01–07)
 │       └── kir/                   # KIR: rezultati, evaluacija klasifikatora, grafikoni
+├── Poster.pdf
 └── README.md
 ```
 
@@ -230,12 +231,12 @@ Sve skripte imaju `--help`.
 
 ## Ograničenja
 
-- KIR prati samo imena i brojeve, a ne opisne informacije (vidi vijest #3448 u anketi).
+- KIR prati samo imena i brojeve, a ne opisne informacije (vijest #3448 u anketi).
 - Klasifikator je treniran na 456 ručnih oznaka; klasa *izmijenjeno* ima samo 20 primjera.
 - KIR je računat na uzorku od 400 kaskada (2,228 članaka, 21,264 jedinice).
 - Anketa obuhvata tri vijesti i 22 ispitanika.
 - Portal_I nema vrijeme objave, pa je redoslijed pouzdan samo u dijelu kaskada.
-- Pri čitanju brojeva iz teksta riječ „sto” se tumači kao 100, pa se i oblik „što” bez dijakritike može pogrešno pročitati kao broj.
+- Pri čitanju brojeva iz teksta riječ "sto" se tumači kao 100, pa se i oblik "što" bez dijakritike može pogrešno pročitati kao broj.
 
 ---
 
