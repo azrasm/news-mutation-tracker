@@ -1,0 +1,240 @@
+{
+  "model_key": "mpnet",
+  "model_hf_name": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "max_seq_len": 512,
+  "truncation_stats": {
+    "tokens_median": 410.0,
+    "tokens_p90": 876.0,
+    "pct_over_512": 34.91,
+    "pct_over_max_seq": 34.91
+  },
+  "baseline_random_sim": 0.4684908986091614,
+  "baseline_random_std": 0.19550499320030212,
+  "baseline_random_title_sim": 0.1862046718597412,
+  "p1_to_plast_sim_mean": 0.78492,
+  "p1_to_plast_sim_std": 0.13541,
+  "p1_to_plast_raw_loss_mean": 21.508,
+  "p1_to_plast_raw_loss_std": 13.541,
+  "p1_to_plast_cal_loss_mean": 40.23,
+  "p1_to_plast_cal_loss_std": 24.829,
+  "p1_to_plast_z_mean": 1.619,
+  "p1_to_plast_cal_loss_same_lang_mean": 39.346,
+  "within_chain_std_mean": 13.442,
+  "step_curve": [
+    {
+      "step": 1,
+      "broj_clanaka": 6673,
+      "prosj_kasnjenje_min": 0.0,
+      "sim_origin_mean": 1.0,
+      "sim_origin_std": 0.0,
+      "raw_loss_mean": 0.0,
+      "raw_loss_std": 0.0,
+      "cal_loss_mean": 0.0,
+      "cal_loss_std": 0.0,
+      "z_mean": 2.719,
+      "title_sim_mean": 1.0,
+      "omjer_duzine": 1.0
+    },
+    {
+      "step": 2,
+      "broj_clanaka": 6673,
+      "prosj_kasnjenje_min": 363.3258354563165,
+      "sim_origin_mean": 0.8030148823617564,
+      "sim_origin_std": 0.14049791323472138,
+      "raw_loss_mean": 19.698511763824367,
+      "raw_loss_std": 14.04979132347215,
+      "cal_loss_mean": 36.84487022328788,
+      "cal_loss_std": 25.835617874445706,
+      "z_mean": 1.711080923123033,
+      "title_sim_mean": 0.7472448628802637,
+      "omjer_duzine": 3.079235726060243
+    },
+    {
+      "step": 3,
+      "broj_clanaka": 6673,
+      "prosj_kasnjenje_min": 494.9897047804585,
+      "sim_origin_mean": 0.7991754713022629,
+      "sim_origin_std": 0.13806430110166243,
+      "raw_loss_mean": 20.082452869773718,
+      "raw_loss_std": 13.806430110166248,
+      "cal_loss_mean": 37.587705679604376,
+      "cal_loss_std": 25.429106001037145,
+      "z_mean": 1.6914390828712722,
+      "title_sim_mean": 0.7433429222238873,
+      "omjer_duzine": 3.0484678555372398
+    },
+    {
+      "step": 4,
+      "broj_clanaka": 6673,
+      "prosj_kasnjenje_min": 652.6815824966283,
+      "sim_origin_mean": 0.7946694395324442,
+      "sim_origin_std": 0.1370230988491029,
+      "raw_loss_mean": 20.533056046755583,
+      "raw_loss_std": 13.702309884910292,
+      "cal_loss_mean": 38.39445436835007,
+      "cal_loss_std": 25.12220610486453,
+      "z_mean": 1.668385433837854,
+      "title_sim_mean": 0.735570777761127,
+      "omjer_duzine": 3.1045478795144614
+    },
+    {
+      "step": 5,
+      "broj_clanaka": 6673,
+      "prosj_kasnjenje_min": 920.7844297916979,
+      "sim_origin_mean": 0.787462108496928,
+      "sim_origin_std": 0.13514957460769794,
+      "raw_loss_mean": 21.25378915030721,
+      "raw_loss_std": 13.51495746076979,
+      "cal_loss_mean": 39.77874434287427,
+      "cal_loss_std": 24.852745787004213,
+      "z_mean": 1.6315248014386334,
+      "title_sim_mean": 0.718904804435786,
+      "omjer_duzine": 3.1525859433538135
+    },
+    {
+      "step": 6,
+      "broj_clanaka": 2606,
+      "prosj_kasnjenje_min": 1047.2875671527245,
+      "sim_origin_mean": 0.7785874481964697,
+      "sim_origin_std": 0.13599682812312605,
+      "raw_loss_mean": 22.14125518035303,
+      "raw_loss_std": 13.5996828123126,
+      "cal_loss_mean": 41.410371834228705,
+      "cal_loss_std": 24.917886371968425,
+      "z_mean": 1.5861250959324635,
+      "title_sim_mean": 0.7121032732156563,
+      "omjer_duzine": 3.4330679201841905
+    },
+    {
+      "step": 7,
+      "broj_clanaka": 884,
+      "prosj_kasnjenje_min": 1167.8808823529412,
+      "sim_origin_mean": 0.770759649321267,
+      "sim_origin_std": 0.13627159690561502,
+      "raw_loss_mean": 22.924035067873305,
+      "raw_loss_std": 13.627159690561502,
+      "cal_loss_mean": 42.837721719457015,
+      "cal_loss_std": 24.879264329566826,
+      "z_mean": 1.5461153846153848,
+      "title_sim_mean": 0.6995227036199094,
+      "omjer_duzine": 3.507908371040724
+    }
+  ],
+  "portal_stats": [
+    {
+      "portal_id": "Portal_G",
+      "broj_prenosa": 3667,
+      "prosj_kasnjenje_min": 633.4940823561494,
+      "sim_mean": 0.8133606626670303,
+      "sim_std": 0.13527344885554118,
+      "cal_loss_mean": 34.95077174802291,
+      "cal_loss_std": 24.966483049279496,
+      "title_drift_mean": 7.170212707935643,
+      "len_ratio_mean": 2.8535961276247614
+    },
+    {
+      "portal_id": "Portal_D",
+      "broj_prenosa": 2676,
+      "prosj_kasnjenje_min": 773.9236547085202,
+      "sim_mean": 0.8131900411061286,
+      "sim_std": 0.13011532050288477,
+      "cal_loss_mean": 34.996089312406575,
+      "cal_loss_std": 24.01953156961633,
+      "title_drift_mean": 9.659641255605381,
+      "len_ratio_mean": 2.854341928251121
+    },
+    {
+      "portal_id": "Portal_C",
+      "broj_prenosa": 3843,
+      "prosj_kasnjenje_min": 565.4843611761644,
+      "sim_mean": 0.8109804709862086,
+      "sim_std": 0.13562284280376113,
+      "cal_loss_mean": 35.39010668748374,
+      "cal_loss_std": 25.011928166351264,
+      "title_drift_mean": 7.089888108248764,
+      "len_ratio_mean": 2.8802105126203483
+    },
+    {
+      "portal_id": "Portal_E",
+      "broj_prenosa": 4913,
+      "prosj_kasnjenje_min": 638.1542234887035,
+      "sim_mean": 0.8005322023203745,
+      "sim_std": 0.13208306949470813,
+      "cal_loss_mean": 37.33832424180745,
+      "cal_loss_std": 24.286611797362355,
+      "title_drift_mean": 5.282992061876654,
+      "len_ratio_mean": 3.074339303887645
+    },
+    {
+      "portal_id": "Portal_B",
+      "broj_prenosa": 4800,
+      "prosj_kasnjenje_min": 672.0844791666667,
+      "sim_mean": 0.7996829083333333,
+      "sim_std": 0.13338302766490187,
+      "cal_loss_mean": 37.50454479166667,
+      "cal_loss_std": 24.5630841720542,
+      "title_drift_mean": 5.6373750000000005,
+      "len_ratio_mean": 3.379789375
+    },
+    {
+      "portal_id": "Portal_A",
+      "broj_prenosa": 4634,
+      "prosj_kasnjenje_min": 669.2232196806215,
+      "sim_mean": 0.7903999309451877,
+      "sim_std": 0.13122929748401313,
+      "cal_loss_mean": 39.26291842900302,
+      "cal_loss_std": 24.206157654256568,
+      "title_drift_mean": 5.567453603798015,
+      "len_ratio_mean": 3.3667641346568837
+    },
+    {
+      "portal_id": "Portal_F",
+      "broj_prenosa": 725,
+      "prosj_kasnjenje_min": 875.6102068965517,
+      "sim_mean": 0.7897228965517241,
+      "sim_std": 0.1333015894924425,
+      "cal_loss_mean": 39.434823448275864,
+      "cal_loss_std": 24.73673964443864,
+      "title_drift_mean": 8.350027586206895,
+      "len_ratio_mean": 5.167177931034483
+    },
+    {
+      "portal_id": "Portal_H",
+      "broj_prenosa": 4105,
+      "prosj_kasnjenje_min": 659.664628501827,
+      "sim_mean": 0.7594249744214372,
+      "sim_std": 0.15334334087068016,
+      "cal_loss_mean": 44.78622898903776,
+      "cal_loss_std": 27.766342484807286,
+      "title_drift_mean": 4.327668696711328,
+      "len_ratio_mean": 3.799829232643118
+    },
+    {
+      "portal_id": "Portal_I",
+      "broj_prenosa": 1085,
+      "prosj_kasnjenje_min": 896.1475576036867,
+      "sim_mean": 0.6997201198156682,
+      "sim_std": 0.12340868423396438,
+      "cal_loss_mean": 56.132706912442394,
+      "cal_loss_std": 22.39720459121487,
+      "title_drift_mean": 2.4356129032258065,
+      "len_ratio_mean": 0.3723345622119816
+    }
+  ],
+  "lang_stats": [
+    {
+      "cross_lingual": 0,
+      "parova": 29269,
+      "sim_mean": 0.7983997235983463,
+      "cal_loss_mean": 37.732027196009426,
+      "z_mean": 1.687471044449759
+    },
+    {
+      "cross_lingual": 1,
+      "parova": 1179,
+      "sim_mean": 0.6703286174724343,
+      "cal_loss_mean": 61.230331636980495,
+      "z_mean": 1.0323765903307889
+    }
+  ]
+}
