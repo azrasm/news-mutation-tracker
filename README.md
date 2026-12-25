@@ -164,14 +164,15 @@ news-mutation-tracker/
 │   │   ├── eval_model_6_qwen3.py
 │   │   └── eval_model_7_e5.py
 │   ├── evaluation/
-│   │   ├── KIR.py                 # Key Information Retention
-│   │   └── poredjenje_modela.py   # poređenje svih modela
+│   │   ├── KIR.py                  # Key Information Retention
+│   │   └── poredjenje_modela.py    # poređenje svih modela
 │   └── results/
-│       ├── eval_model_*.csv       # rezultati po paru članaka
-│       ├── summary_model_*.json   # sažeci po modelu
+│       ├── eval_model_*.csv        # rezultati po paru članaka
+│       ├── summary_model_*.json    # sažeci po modelu
 │       ├── poredjenje_modela_summary.json
-│       ├── figures_poredjenje/    # grafikoni poređenja (01–07)
-│       └── kir/                   # KIR: rezultati, evaluacija klasifikatora, grafikoni
+│       ├── figures_poredjenje/     # grafikoni poređenja (01–07)
+|       ├── Anketa_poredjenje.ipynb # notebook za poređenje KIR-a i modela na vijestima iz ankete
+│       └── kir/                    # KIR: rezultati, evaluacija klasifikatora, grafikoni
 ├── Poster.pdf
 └── README.md
 ```
