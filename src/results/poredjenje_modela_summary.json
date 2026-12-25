@@ -1,0 +1,473 @@
+{
+  "modeli": {
+    "BERTić": "classla/bcms-bertic",
+    "LaBSE": "sentence-transformers/LaBSE",
+    "DistilUSE": "sentence-transformers/distiluse-base-multilingual-cased-v2",
+    "MPNet": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+    "BGE-M3": "BAAI/bge-m3",
+    "e5": "intfloat/multilingual-e5-large",
+    "Qwen3": "Qwen/Qwen3-Embedding-0.6B"
+  },
+  "broj_parova": 30448,
+  "broj_kaskada": 6673,
+  "pouzdanost": [
+    {
+      "model": "BERTić",
+      "šum b": 0.9845,
+      "σ šuma": 0.0127,
+      "sličnost iste kaskade": 0.9901,
+      "d′": 0.4389,
+      "AUC": 0.6657,
+      "zasićenje 100 % (%)": 18.4708,
+      "pad = 0 % (%)": 0.2595
+    },
+    {
+      "model": "LaBSE",
+      "šum b": 0.375,
+      "σ šuma": 0.101,
+      "sličnost iste kaskade": 0.7759,
+      "d′": 3.9711,
+      "AUC": 0.996,
+      "zasićenje 100 % (%)": 0.023,
+      "pad = 0 % (%)": 0.0296
+    },
+    {
+      "model": "DistilUSE",
+      "šum b": 0.2427,
+      "σ šuma": 0.1223,
+      "sličnost iste kaskade": 0.7205,
+      "d′": 3.907,
+      "AUC": 0.9961,
+      "zasićenje 100 % (%)": 0.0099,
+      "pad = 0 % (%)": 0.0197
+    },
+    {
+      "model": "MPNet",
+      "šum b": 0.4685,
+      "σ šuma": 0.1955,
+      "sličnost iste kaskade": 0.7984,
+      "d′": 1.6875,
+      "AUC": 0.9137,
+      "zasićenje 100 % (%)": 2.0395,
+      "pad = 0 % (%)": 0.0164
+    },
+    {
+      "model": "BGE-M3",
+      "šum b": 0.3329,
+      "σ šuma": 0.0686,
+      "sličnost iste kaskade": 0.8307,
+      "d′": 7.2582,
+      "AUC": 1.0,
+      "zasićenje 100 % (%)": 0.0,
+      "pad = 0 % (%)": 0.0197
+    },
+    {
+      "model": "e5",
+      "šum b": 0.852,
+      "σ šuma": 0.0337,
+      "sličnost iste kaskade": 0.9361,
+      "d′": 2.4957,
+      "AUC": 0.9625,
+      "zasićenje 100 % (%)": 0.5813,
+      "pad = 0 % (%)": 0.069
+    },
+    {
+      "model": "Qwen3",
+      "šum b": 0.4502,
+      "σ šuma": 0.0934,
+      "sličnost iste kaskade": 0.8149,
+      "d′": 3.9031,
+      "AUC": 0.998,
+      "zasićenje 100 % (%)": 0.0033,
+      "pad = 0 % (%)": 0.0657
+    }
+  ],
+  "nivo": [
+    {
+      "model": "BERTić",
+      "pad svi (%)": 59.709,
+      "pad isti jezik (%)": 58.011,
+      "CI 2.5 %": 57.272,
+      "CI 97.5 %": 58.698,
+      "std (%)": 29.195,
+      "medijan (%)": 56.7
+    },
+    {
+      "model": "LaBSE",
+      "pad svi (%)": 38.896,
+      "pad isti jezik (%)": 38.629,
+      "CI 2.5 %": 38.215,
+      "CI 97.5 %": 39.045,
+      "std (%)": 17.391,
+      "medijan (%)": 39.079
+    },
+    {
+      "model": "DistilUSE",
+      "pad svi (%)": 39.923,
+      "pad isti jezik (%)": 39.546,
+      "CI 2.5 %": 39.097,
+      "CI 97.5 %": 39.917,
+      "std (%)": 16.732,
+      "medijan (%)": 39.78
+    },
+    {
+      "model": "MPNet",
+      "pad svi (%)": 40.23,
+      "pad isti jezik (%)": 39.346,
+      "CI 2.5 %": 38.765,
+      "CI 97.5 %": 39.942,
+      "std (%)": 24.51,
+      "medijan (%)": 36.456
+    },
+    {
+      "model": "BGE-M3",
+      "pad svi (%)": 28.396,
+      "pad isti jezik (%)": 28.223,
+      "CI 2.5 %": 27.862,
+      "CI 97.5 %": 28.566,
+      "std (%)": 14.1,
+      "medijan (%)": 26.385
+    },
+    {
+      "model": "e5",
+      "pad svi (%)": 46.024,
+      "pad isti jezik (%)": 45.047,
+      "CI 2.5 %": 44.548,
+      "CI 97.5 %": 45.547,
+      "std (%)": 20.557,
+      "medijan (%)": 44.098
+    },
+    {
+      "model": "Qwen3",
+      "pad svi (%)": 36.264,
+      "pad isti jezik (%)": 35.707,
+      "CI 2.5 %": 35.368,
+      "CI 97.5 %": 36.05,
+      "std (%)": 14.394,
+      "medijan (%)": 35.086
+    }
+  ],
+  "tok": [
+    {
+      "model": "BERTić",
+      "uzorak": "svi",
+      "P2 (%)": 52.904,
+      "P_max (%)": 61.654,
+      "porast P2→kraj (p.p.)": 8.75,
+      "nagib (p.p./korak)": 1.639,
+      "monoton rast": true
+    },
+    {
+      "model": "BERTić",
+      "uzorak": "uravnoteženo",
+      "P2 (%)": 58.184,
+      "P_max (%)": 61.654,
+      "porast P2→kraj (p.p.)": 3.471,
+      "nagib (p.p./korak)": 0.659,
+      "monoton rast": false
+    },
+    {
+      "model": "LaBSE",
+      "uzorak": "svi",
+      "P2 (%)": 33.099,
+      "P_max (%)": 41.77,
+      "porast P2→kraj (p.p.)": 8.671,
+      "nagib (p.p./korak)": 1.664,
+      "monoton rast": true
+    },
+    {
+      "model": "LaBSE",
+      "uzorak": "uravnoteženo",
+      "P2 (%)": 37.173,
+      "P_max (%)": 41.77,
+      "porast P2→kraj (p.p.)": 4.597,
+      "nagib (p.p./korak)": 0.949,
+      "monoton rast": false
+    },
+    {
+      "model": "DistilUSE",
+      "uzorak": "svi",
+      "P2 (%)": 34.417,
+      "P_max (%)": 42.369,
+      "porast P2→kraj (p.p.)": 7.951,
+      "nagib (p.p./korak)": 1.508,
+      "monoton rast": true
+    },
+    {
+      "model": "DistilUSE",
+      "uzorak": "uravnoteženo",
+      "P2 (%)": 37.621,
+      "P_max (%)": 42.369,
+      "porast P2→kraj (p.p.)": 4.748,
+      "nagib (p.p./korak)": 0.934,
+      "monoton rast": true
+    },
+    {
+      "model": "MPNet",
+      "uzorak": "svi",
+      "P2 (%)": 35.912,
+      "P_max (%)": 41.997,
+      "porast P2→kraj (p.p.)": 6.085,
+      "nagib (p.p./korak)": 1.127,
+      "monoton rast": true
+    },
+    {
+      "model": "MPNet",
+      "uzorak": "uravnoteženo",
+      "P2 (%)": 39.464,
+      "P_max (%)": 41.997,
+      "porast P2→kraj (p.p.)": 2.533,
+      "nagib (p.p./korak)": 0.69,
+      "monoton rast": false
+    },
+    {
+      "model": "BGE-M3",
+      "uzorak": "svi",
+      "P2 (%)": 23.215,
+      "P_max (%)": 30.051,
+      "porast P2→kraj (p.p.)": 6.836,
+      "nagib (p.p./korak)": 1.345,
+      "monoton rast": true
+    },
+    {
+      "model": "BGE-M3",
+      "uzorak": "uravnoteženo",
+      "P2 (%)": 25.253,
+      "P_max (%)": 30.051,
+      "porast P2→kraj (p.p.)": 4.798,
+      "nagib (p.p./korak)": 0.95,
+      "monoton rast": true
+    },
+    {
+      "model": "e5",
+      "uzorak": "svi",
+      "P2 (%)": 41.262,
+      "P_max (%)": 49.569,
+      "porast P2→kraj (p.p.)": 8.307,
+      "nagib (p.p./korak)": 1.367,
+      "monoton rast": true
+    },
+    {
+      "model": "e5",
+      "uzorak": "uravnoteženo",
+      "P2 (%)": 45.771,
+      "P_max (%)": 49.569,
+      "porast P2→kraj (p.p.)": 3.798,
+      "nagib (p.p./korak)": 0.762,
+      "monoton rast": true
+    },
+    {
+      "model": "Qwen3",
+      "uzorak": "svi",
+      "P2 (%)": 31.924,
+      "P_max (%)": 36.975,
+      "porast P2→kraj (p.p.)": 5.05,
+      "nagib (p.p./korak)": 1.049,
+      "monoton rast": true
+    },
+    {
+      "model": "Qwen3",
+      "uzorak": "uravnoteženo",
+      "P2 (%)": 33.921,
+      "P_max (%)": 36.975,
+      "porast P2→kraj (p.p.)": 3.054,
+      "nagib (p.p./korak)": 0.625,
+      "monoton rast": true
+    }
+  ],
+  "spearman_prosjek": 0.618,
+  "kendall_w_kaskade": 0.672,
+  "kendall_w_kaskade_bez_bertica": 0.702,
+  "kendall_w_portali": 0.807,
+  "slaganje_sa_konsenzusom": {
+    "LaBSE": 0.884,
+    "DistilUSE": 0.818,
+    "e5": 0.807,
+    "MPNet": 0.704,
+    "Qwen3": 0.686,
+    "BERTić": 0.654,
+    "BGE-M3": 0.629
+  },
+  "rang_portala": [
+    {
+      "portal_id": "Portal_G",
+      "BERTić": 8,
+      "LaBSE": 1,
+      "DistilUSE": 1,
+      "MPNet": 1,
+      "BGE-M3": 1,
+      "e5": 1,
+      "Qwen3": 1,
+      "prosj. rang": 2.0,
+      "raspon": 7
+    },
+    {
+      "portal_id": "Portal_C",
+      "BERTić": 2,
+      "LaBSE": 2,
+      "DistilUSE": 2,
+      "MPNet": 3,
+      "BGE-M3": 2,
+      "e5": 2,
+      "Qwen3": 2,
+      "prosj. rang": 2.142857142857143,
+      "raspon": 1
+    },
+    {
+      "portal_id": "Portal_D",
+      "BERTić": 1,
+      "LaBSE": 3,
+      "DistilUSE": 3,
+      "MPNet": 2,
+      "BGE-M3": 6,
+      "e5": 3,
+      "Qwen3": 4,
+      "prosj. rang": 3.142857142857143,
+      "raspon": 5
+    },
+    {
+      "portal_id": "Portal_E",
+      "BERTić": 3,
+      "LaBSE": 4,
+      "DistilUSE": 4,
+      "MPNet": 4,
+      "BGE-M3": 3,
+      "e5": 4,
+      "Qwen3": 5,
+      "prosj. rang": 3.857142857142857,
+      "raspon": 2
+    },
+    {
+      "portal_id": "Portal_B",
+      "BERTić": 5,
+      "LaBSE": 5,
+      "DistilUSE": 5,
+      "MPNet": 5,
+      "BGE-M3": 4,
+      "e5": 5,
+      "Qwen3": 3,
+      "prosj. rang": 4.571428571428571,
+      "raspon": 2
+    },
+    {
+      "portal_id": "Portal_H",
+      "BERTić": 4,
+      "LaBSE": 6,
+      "DistilUSE": 6,
+      "MPNet": 8,
+      "BGE-M3": 5,
+      "e5": 6,
+      "Qwen3": 7,
+      "prosj. rang": 6.0,
+      "raspon": 4
+    },
+    {
+      "portal_id": "Portal_A",
+      "BERTić": 7,
+      "LaBSE": 7,
+      "DistilUSE": 7,
+      "MPNet": 7,
+      "BGE-M3": 7,
+      "e5": 7,
+      "Qwen3": 6,
+      "prosj. rang": 6.857142857142857,
+      "raspon": 1
+    },
+    {
+      "portal_id": "Portal_F",
+      "BERTić": 6,
+      "LaBSE": 8,
+      "DistilUSE": 8,
+      "MPNet": 6,
+      "BGE-M3": 8,
+      "e5": 8,
+      "Qwen3": 8,
+      "prosj. rang": 7.428571428571429,
+      "raspon": 2
+    },
+    {
+      "portal_id": "Portal_I",
+      "BERTić": 9,
+      "LaBSE": 9,
+      "DistilUSE": 9,
+      "MPNet": 9,
+      "BGE-M3": 9,
+      "e5": 9,
+      "Qwen3": 9,
+      "prosj. rang": 9.0,
+      "raspon": 0
+    }
+  ],
+  "formalni_faktori": [
+    {
+      "model": "BERTić",
+      "ρ log dužine": 0.469,
+      "ρ |log dužine|": 0.613,
+      "ρ kašnjenje": 0.346,
+      "R² formalni faktori": 0.416,
+      "pad isti jezik (%)": 55.829,
+      "pad promjena jezika (%)": 99.977,
+      "kazna za prevod (perc. poeni)": 42.354
+    },
+    {
+      "model": "LaBSE",
+      "ρ log dužine": 0.42,
+      "ρ |log dužine|": 0.625,
+      "ρ kašnjenje": 0.415,
+      "R² formalni faktori": 0.422,
+      "pad isti jezik (%)": 35.853,
+      "pad promjena jezika (%)": 43.999,
+      "kazna za prevod (perc. poeni)": 13.795
+    },
+    {
+      "model": "DistilUSE",
+      "ρ log dužine": 0.403,
+      "ρ |log dužine|": 0.596,
+      "ρ kašnjenje": 0.405,
+      "R² formalni faktori": 0.386,
+      "pad isti jezik (%)": 36.909,
+      "pad promjena jezika (%)": 47.444,
+      "kazna za prevod (perc. poeni)": 18.457
+    },
+    {
+      "model": "MPNet",
+      "ρ log dužine": 0.515,
+      "ρ |log dužine|": 0.714,
+      "ρ kašnjenje": 0.323,
+      "R² formalni faktori": 0.498,
+      "pad isti jezik (%)": 37.732,
+      "pad promjena jezika (%)": 61.23,
+      "kazna za prevod (perc. poeni)": 25.249
+    },
+    {
+      "model": "BGE-M3",
+      "ρ log dužine": 0.081,
+      "ρ |log dužine|": 0.29,
+      "ρ kašnjenje": 0.338,
+      "R² formalni faktori": 0.175,
+      "pad isti jezik (%)": 25.383,
+      "pad promjena jezika (%)": 31.69,
+      "kazna za prevod (perc. poeni)": 17.742
+    },
+    {
+      "model": "e5",
+      "ρ log dužine": 0.51,
+      "ρ |log dužine|": 0.677,
+      "ρ kašnjenje": 0.377,
+      "R² formalni faktori": 0.487,
+      "pad isti jezik (%)": 43.199,
+      "pad promjena jezika (%)": 68.101,
+      "kazna za prevod (perc. poeni)": 33.257
+    },
+    {
+      "model": "Qwen3",
+      "ρ log dužine": 0.183,
+      "ρ |log dužine|": 0.343,
+      "ρ kašnjenje": 0.257,
+      "R² formalni faktori": 0.152,
+      "pad isti jezik (%)": 33.663,
+      "pad promjena jezika (%)": 47.995,
+      "kazna za prevod (perc. poeni)": 27.52
+    }
+  ]
+}
