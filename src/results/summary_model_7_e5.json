@@ -1,0 +1,13 @@
+{
+  "model_key": "e5",
+  "model_hf_name": "intfloat/multilingual-e5-large",
+  "baseline_random_sim": 0.852,
+  "baseline_random_std": 0.0337,
+  "p1_to_plast_sim_mean": 0.9319268933625909,
+  "p1_to_plast_sim_std": 0.03100252030834168,
+  "p1_to_plast_raw_loss_mean": 6.807310663740907,
+  "p1_to_plast_raw_loss_std": 3.100252030834168,
+  "p1_to_plast_cal_loss_mean": 46.02376302706016,
+  "p1_to_plast_cal_loss_std": 20.872222591116255,
+  "within_chain_std_mean": 10.306421324535114
+}
