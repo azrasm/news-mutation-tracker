@@ -1,7 +1,7 @@
 # news-mutation-tracker
 <img width="3179" height="4494" alt="Poster" src="https://github.com/user-attachments/assets/b3cb6db2-27dc-4db7-8a0c-8caf9ea18ad3" />
 
-**Graph-Based Modeling of News Propagation and Semantic Mutation Across Online Media**
+# Graph-Based Modeling of News Propagation and Semantic Mutation Across Online Media
 
 Koliko se informacija izgubi, izmijeni ili doda dok se ista vijest prenosi s portala na portal? Projekat prati vijesti kroz 9 bosanskohercegovačkih portala i mjeri promjenu sadržaja na tri načina:
 
@@ -13,7 +13,7 @@ Koliko se informacija izgubi, izmijeni ili doda dok se ista vijest prenosi s por
 
 ## Glavni nalazi
 
-| | |
+| Nalaz | Opis |
 |---|---|
 | **≈ 40 %** | ključnih imena i brojeva nestane od prvog do posljednjeg portala (KIR gubitak 39.9 %, ponderisan bitnošću 29.1 %) |
 | **21 % → 55 %** | gubitak raste s kašnjenjem: 21.2 % kad se vijest prenese za ≤ 30 min, 55.3 % nakon više od 24 h |
