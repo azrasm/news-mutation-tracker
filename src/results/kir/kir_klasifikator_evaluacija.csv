@@ -1,0 +1,4 @@
+pristup,macro_F1,tacnost,F1_PRISUTNA,F1_IZOSTAVLJENA,F1_IZMIJENJENA
+random_forest,0.699,0.77,0.795,0.772,0.531
+logisticka_regresija,0.563,0.662,0.765,0.642,0.283
+pravila,0.465,0.529,0.461,0.598,0.337

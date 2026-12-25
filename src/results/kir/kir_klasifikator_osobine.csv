@@ -1,0 +1,16 @@
+,vaznost
+ctx_sim,0.254
+fuzzy_max,0.135
+num_rel_diff,0.134
+log_len,0.132
+unit_other_num,0.074
+stem_share,0.066
+is_number,0.059
+num_present,0.046
+ctx_sim_hit,0.043
+is_org,0.028
+is_person,0.013
+is_loc,0.01
+is_date,0.005
+exact,0.002
+num_unit_present,0.0

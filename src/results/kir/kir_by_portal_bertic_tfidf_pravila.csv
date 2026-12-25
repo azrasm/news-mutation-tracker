@@ -1,0 +1,10 @@
+portal_id,clanaka,pokrivenost_kljucnih_pct,relativno_pp,ci95_pp,iskrivljavanje_kljucnih_pct,medijan_duzine
+Portal_A,357,72.62,6.01,1.82,1.02,1654
+Portal_B,328,71.8,4.78,1.91,0.84,1811
+Portal_E,320,70.26,3.73,1.85,0.67,1525
+Portal_G,250,72.32,3.72,2.09,1.04,1628
+Portal_H,267,69.01,2.71,2.22,1.03,2013
+Portal_C,252,68.48,2.16,2.34,0.71,1451
+Portal_D,165,67.12,2.05,2.86,0.84,1696
+Portal_F,59,65.58,1.66,4.68,1.19,2877
+Portal_I,230,34.35,-32.93,2.76,0.98,345
