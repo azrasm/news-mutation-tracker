@@ -1,0 +1,13 @@
+{
+  "model_key": "qwen3",
+  "model_hf_name": "Qwen/Qwen3-Embedding-0.6B",
+  "baseline_random_sim": 0.45018231868743896,
+  "baseline_random_std": 0.09344765543937683,
+  "p1_to_plast_sim_mean": 0.8006150125117383,
+  "p1_to_plast_sim_std": 0.08018802347460395,
+  "p1_to_plast_raw_loss_mean": 19.938498748826174,
+  "p1_to_plast_raw_loss_std": 8.018802347460396,
+  "p1_to_plast_cal_loss_mean": 36.26383695594168,
+  "p1_to_plast_cal_loss_std": 14.584475209809147,
+  "within_chain_std_mean": 9.17229102740703
+}
